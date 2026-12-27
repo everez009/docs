@@ -40,7 +40,7 @@ Open the layout menu at the top right, choose **Save layout** and give it a name
 
 ## Ask Doji
 
-Click the Doji button in the toolbar (or press ⌘J) to ask about your charts, or to have them drawn on for you. It needs your Claude subscription or an API key. See [Doji](/doji/overview).
+Click the Doji button in the toolbar (or press ⌘J) to ask about your charts, or to have them drawn on for you. It needs a subscription you already pay for or an API key. See [Doji](/doji/overview).
 
 ## Next steps
 

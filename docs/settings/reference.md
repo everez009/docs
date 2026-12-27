@@ -18,7 +18,7 @@ Press âŒ˜, (Ctrl+, on Windows and Linux). On macOS you can also use **Settingsâ€
 | **MetaTrader 5** | Windows only: read prices from the terminal on this computer. See [MetaTrader 5 prices](/markets/metatrader). |
 | **Brokers** | Connect a broker to trade with. See [Live trading](/trading/live-trading). |
 | **Custom Sources** | Your own series from files, web APIs, streams, databases and programs. See [Your own data](/markets/your-own-data). |
-| **AI Assistant** | Who answers [Doji](/doji/overview): your Claude subscription, or a provider, model and API key of your own. Also whether it asks before changing things. See [Set up Doji](/doji/setup). |
+| **AI Assistant** | Who answers [Doji](/doji/overview): a subscription you already pay for, or a provider, model and API key of your own. Also whether it asks before changing things. See [Set up Doji](/doji/setup). |
 | **Notifications** | Price alert delivery, alert sounds and in-app banners. On macOS and Windows, this page also controls desktop notifications, and on macOS the background agent. See [Delivery](/alerts/delivery). |
 | **Webhooks** | Web addresses that alerts can post to. See [Delivery](/alerts/delivery). |
 | **Snapshots** | The host for shared chart pictures, an optional access token, whether pictures include orders and positions, and the resolution. See [Snapshots](/charts/snapshots). |

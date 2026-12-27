@@ -1,6 +1,6 @@
 # Doji in Pine Studio
 
-[Doji](/doji/overview), the AI assistant, has a panel in Pine Studio. Describe what you want in plain words, and it reads your script, tests its changes and proposes edits. It uses the same Claude subscription or API key as the rest of Doji, so [set that up](/doji/setup) first.
+[Doji](/doji/overview), the AI assistant, has a panel in Pine Studio. Describe what you want in plain words, and it reads your script, tests its changes and proposes edits. It uses the same subscription or API key as the rest of Doji, so [set that up](/doji/setup) first. The panel says plainly which one is answering: with Qoder turned on, it says the script is sent to Qoder through the Qoder CLI.
 
 ## Use it
 
@@ -28,7 +28,7 @@ The **Manual** / **Auto** button next to the mode applies only to **Edit**. **Ma
 
 ## What is sent
 
-- When you send a message, the open script and your message go to your provider, or to Anthropic through Claude Code. DegenView runs no server in between.
+- When you send a message, the open script and your message go to your provider, or to the subscription program you turned on. DegenView runs no server in between.
 - Doji can compile and profile your script as it works, and it reads what those tools report back.
 - One request can take up to 12 calls to the model, so long conversations cost more.
 
